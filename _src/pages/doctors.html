@@ -1,0 +1,30 @@
+<section class="page-hero">
+  <div class="wrap">
+    <div class="page-hero-card">
+      <img class="hero-moire" src="assets/img/moire.svg" alt="">
+      <div>
+        <nav class="crumbs"><a href="index.html">Главная</a><span>/</span><span>Специалисты</span></nav>
+        <h1 class="h-xl">Специалисты <em>«Муар Клиники»</em></h1>
+        <p class="lead">Залог успешного лечения — не только навыки каждого врача, но и безупречная командная работа. Выберите специалиста и сделайте первый шаг к здоровой жизни.</p>
+      </div>
+      <div class="page-hero-aside">
+        <a class="btn btn-primary" href="{{BOOK}}" target="_blank" rel="noopener">{{ico:calendar}}Записаться онлайн</a>
+        <a class="btn btn-light" href="{{PHONE_HREF}}">{{ico:phone}}{{PHONE}}</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-sm" style="padding-top:40px">
+  <div class="wrap">
+    <div class="sec-head" style="margin-bottom:20px;align-items:center">
+      <label class="search"><span class="sr-only">Поиск врача</span>{{ico:search}}<input type="search" id="docSearch" placeholder="Фамилия или специальность" autocomplete="off"></label>
+      <span class="muted" id="docCount"></span>
+    </div>
+    <div class="filters" id="docFilters">{{FILTERS}}</div>
+    <div class="doc-grid" id="docGrid">
+{{DOCTORS_ALL}}
+    </div>
+    <div class="empty" id="docEmpty">Никого не нашли. Попробуйте другой запрос или <a class="link-arrow" href="{{WA}}" target="_blank" rel="noopener">спросите администратора</a></div>
+  </div>
+</section>
