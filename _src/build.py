@@ -562,7 +562,7 @@ SCHEMA = json.dumps({
     "openingHours": ["Mo-Fr 08:00-18:00", "Sa 09:00-18:00"],
 }, ensure_ascii=False)
 
-VERSION = "1"
+VERSION = "2"
 
 PAGE_META = {
     "index.html": ("Муар Клиника — центр доказательной и превентивной медицины в Ставрополе",

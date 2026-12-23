@@ -18,9 +18,12 @@
 <section class="section-sm" style="padding-top:40px">
   <div class="wrap">
     <div class="price-box">
-      <div id="medflexPricesWidgetData" data-src="https://booking.medflex.ru?user=971681785df00ae08306be88180f9902"></div>
-      <script defer src="https://booking.medflex.ru/components/prices/prices_widget.js" charset="utf-8"></script>
-      <noscript>Для просмотра цен включите JavaScript или позвоните нам: {{PHONE}}</noscript>
+      <iframe class="price-frame" src="https://booking.medflex.ru/prices/?user=971681785df00ae08306be88180f9902&amp;originUrl=https://muare-clinique.ru" title="Прайс-лист Муар Клиники" loading="lazy"></iframe>
+    </div>
+    <div class="price-help">
+      <span class="muted">Прайс не отображается?</span>
+      <a class="link-arrow" href="https://booking.medflex.ru/prices/?user=971681785df00ae08306be88180f9902&amp;originUrl=https://muare-clinique.ru" target="_blank" rel="noopener">Открыть прайс в новой вкладке {{ico:arrow}}</a>
+      <a class="link-arrow" href="{{PHONE_HREF}}">Позвонить {{PHONE}} {{ico:arrow}}</a>
     </div>
     <p class="note">* Не является публичной офертой. Точную стоимость уточняйте у администратора.</p>
   </div>

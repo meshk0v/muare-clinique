@@ -335,8 +335,10 @@ a.contact-card:hover{border-color:var(--rose);transform:translateY(-3px)}
 .doc-file span{width:44px;height:52px;border-radius:8px;background:var(--grad-soft);display:grid;place-items:center;font-size:11px;font-weight:800;color:var(--plum);flex:none}
 
 /* ---------- цены ---------- */
-.price-box{background:#fff;border-radius:28px;border:1px solid var(--line);padding:32px;min-height:400px}
-.note{font-size:13.5px;color:var(--muted);margin-top:16px}
+.price-box{background:#fff;border-radius:28px;border:1px solid var(--line);padding:12px;overflow:hidden}
+.price-frame{display:block;width:100%;height:min(1100px,calc(100vh - 140px));min-height:560px;border:0;border-radius:18px;background:#fff}
+.price-help{display:flex;flex-wrap:wrap;gap:10px 28px;align-items:center;margin-top:18px}
+.note{font-size:13.5px;color:var(--muted);margin-top:10px}
 
 /* ---------- модалка ---------- */
 .modal{position:fixed;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;padding:20px;visibility:hidden;opacity:0;transition:.25s}
